@@ -2,3 +2,5 @@
 
 /* Maintain readable controls on compact screens. */
 label,.primary,.secondary{font-size:12px}.check,.quiet-note,.reading-hint,.status,.guide p,.privacy{font-size:12px}.prompt-meta,.prompt-nav,.record-actions>span,.text-button{font-size:11px}.pill{font-size:10px}
+
+.set-picker{margin-top:24px;padding:14px;background:#f3f6ef;border-radius:8px}.set-picker label{margin:0 0 8px}.set-picker select{width:100%;padding:10px;border:1px solid #cdd7c9;background:white;color:var(--ink);border-radius:5px;font:inherit;font-size:12px}.set-picker p{font-size:11px;line-height:1.6;color:#63765b;margin-bottom:0}.session-stats{display:grid;grid-template-columns:1fr auto;gap:10px;font-size:11px;line-height:1.5;margin:15px 0}.session-stats span{color:#68795f}.session-stats strong{font-weight:500}
